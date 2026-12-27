@@ -1,0 +1,17 @@
+[package]
+name = "cargo-install-git"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Install Rust binaries from Git repositories with SHA-1 and SHA-256 support."
+license = "MIT"
+repository = "https://github.com/mkusaka/cargo-install-git"
+readme = "README.md"
+keywords = ["cargo", "git", "sha256", "install", "cli"]
+categories = ["command-line-utilities", "development-tools::cargo-plugins"]
+
+[dependencies]
+anyhow = "1"
+cargo_metadata = "0.19"
+clap = { version = "4.5", features = ["derive"] }
+tempfile = "3"
